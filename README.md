@@ -43,6 +43,9 @@ See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation a
 * 2026-11-25: Fix: use %ProgramW6432% instead of %ProgramFiles%" in the x86 build
 * 2026-11-25: Fix: Rebuild missing folders
 * 2026-11-25: Fix: trayicon left/right mouse click
+* 2026-03-19: Project started [Delphi](https://github.com/RemusRigo/QuickLauncher-Delphi)
 * 2026-03-19: Add: Rebuild missing folders
 * 2026-03-19: Add: ICO: [Terminal](https://icon-icons.com/icon/terminal/11503) by Susumu Yoshida
 * 2026-03-18: Project started (Based on the VB.NET version of QuickLauncher)
+* 2026-03-08: Project started from scratch (old project was lost) [VB.NET](https://github.com/RemusRigo/QuickLauncher-VB.NET)
+* 2012-03-26: Project started
